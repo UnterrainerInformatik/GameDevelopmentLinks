@@ -180,6 +180,7 @@ This section contains tips about how to structure your programs or how to achiev
 * [**Deferred Rendering In XNA**](http://www.catalinzima.com/xna/tutorials/deferred-rendering-in-xna/) - A nice tutorial from Catalin Zima explaining the basics of deferred rendering providing code examples.
 * [**2D Deferred Lighting**](http://www.soolstyle.com/2010/02/15/2d-deferred-lightning/) - A nice article explaining several 2D lighting techniques. Nice read.
 * [**How to project decals**](http://blog.wolfire.com/2009/06/how-to-project-decals/) - A Wolfire blog post about how to project your decals in 3D.
+* [**WebGPU Storm Clouds**](https://anriku-ventures.github.io/webgpu-storm-clouds/?shader=storm-cloud) - To see how a lightning bolt branches, choose `cloud/lightning.wgsl` under *Jump to source*. You can read the WGSL even if your browser can't run the demo.
 
 ### Networking
 * [**What Every Programmer Needs To Know About Game Networking**](http://gafferongames.com/networking-for-game-programmers/what-every-programmer-needs-to-know-about-game-networking/) - Very nice and short article describing the basics of game networking.
