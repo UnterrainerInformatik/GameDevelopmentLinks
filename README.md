@@ -350,6 +350,7 @@ You want a sky-, grass- or other texture? These sites contain, besides other stu
   Despite the name it contains really great textures (seamless ones as well).		
   It is neatly explained again on the home-page of this site. Thanks Eric Matyas. Great work. Please consider donating a small amount of money for all the hard work.		
 * [**TreeIt**](http://www.evolved-software.com/treeit/treeit) - A nice piece of work from EVOLVED software. Thanks. Procedurally generates 3D trees you are free to use in your games.
+* [**Horrd**](https://horrd.com/models/small-glb/) - Free CC0 3D props in GLB format, each under 2 MB. Filter by triangle count and dimensions before downloading. The hallway example shows how repeating a mesh affects the scene budget.
 * [**Kenney**](https://www.kenney.nl) Kenney, a game studio that creates a wide array of games and game assets for other developers to use (for free!). All assets are high quality 2D, 3D, UI and sound assets.
 		
 ### Fonts		
