@@ -248,6 +248,7 @@ Here you find game-engines, extensions, etc.
 * [**Corund**](https://github.com/impworks/corund) ![Github stars](https://img.shields.io/github/stars/impworks/corund.svg) - Corund is a 2D game engine for mobile games, based on Monogame (open implementation of XNA). Inherit from a variety of existing objects and behaviours to easily compose a game or a prototype.
 * [**Simplex Engine**](https://github.com/lofcz/SimplexRpgEngine) ![Github stars](https://img.shields.io/github/stars/lofcz/SimplexRpgEngine.svg) - Free alternative to Game Maker Studio 2, porting and flavoring GML to C#, running on MonoGame.
 * [**Lost Astronaut's Game Creation Framework**](https://github.com/LAGameStudio/apolune) an AGPL game engine written for WinAPI entirely in C++ that handles graphics, games and other functionality, the product of a 15 year long project only recently released as open source
+* [**Space3d**](https://github.com/SpaceCorps/Space3d) ![Github stars](https://img.shields.io/github/stars/SpaceCorps/Space3d.svg) - A Rust 3D engine with a scene editor and support for running gameplay tests without a window.
 
 ### Physics
 
